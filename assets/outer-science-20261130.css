@@ -1,0 +1,3 @@
+.neptune-weather-note{position:absolute;left:16px;bottom:74px;max-width:245px;color:#b4c9d1;font:11px/1.4 system-ui;pointer-events:none;text-shadow:0 1px 4px #000}.neptune-weather-note[hidden]{display:none}
+@media(max-width:600px){.neptune-weather-note{left:12px;bottom:69px;max-width:190px;font-size:10px}}
+@media(max-height:500px){.neptune-weather-note{left:12px;bottom:65px;max-width:170px;font-size:10px}}
