@@ -1,0 +1,39 @@
+/* These classes are installed only on standalone Venus result dialogs. */
+body #result.veil-result-menu.compact-result[data-result-panel=ecard]{display:flex!important;flex-direction:column;max-height:calc(100dvh - 24px)!important;min-height:0!important;overflow:hidden!important;padding:0!important}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard] .v3-result{display:flex!important;flex-direction:column!important;min-height:0!important;overflow:hidden!important;padding:0!important}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard] #v3-result-card{flex:1 1 auto!important;min-height:0!important;overflow:auto!important;overscroll-behavior:contain;padding:0!important}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard] .ascent-result-actions.postcard-action-bar{display:grid!important;grid-template-columns:2fr 1fr!important;flex:0 0 auto!important;gap:8px!important;padding:10px!important;background:#201c17;margin:0!important}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard] .ascent-result-actions:has(.action-site){grid-template-columns:2fr 1fr 1fr!important}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard] .ascent-result-actions button{flex:0 0 auto!important;min-height:48px!important;margin:0!important;padding:8px 12px!important;width:100%!important;font:600 14px system-ui!important;border-radius:8px!important;touch-action:manipulation}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard] .action-retry{color:#201c17!important;background:#e8c58a!important;border:1px solid #e8c58a!important}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard] .ascent-result-actions button:not(.action-retry){color:#eee3cd!important;background:transparent!important;border:1px solid #eee3cd40!important;font-weight:500!important}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard] button:focus-visible{outline:3px solid #fff!important;outline-offset:-4px!important}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard] .ecard-footer button,body #result.veil-result-menu.compact-result[data-result-panel=ecard] .ecard-records-link{min-height:44px!important;touch-action:manipulation}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard] .veil-result-time{display:none}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard].veil-result-failure{width:min(520px,calc(100vw - 24px))!important;height:fit-content!important;background:#201c17!important}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard].veil-result-failure .v3-result{height:auto!important;flex:0 0 auto;gap:0;padding:24px 20px 0!important;text-align:center}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard].veil-result-failure #result-kicker{letter-spacing:.14em;font-size:11px;color:#d6b77f}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard].veil-result-failure #result-title{margin:12px 0;font-size:clamp(22px,5vw,32px);line-height:1.15}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard].veil-result-failure #result-score{font:500 16px system-ui;color:#c9c0af;margin:0 0 16px}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard].veil-result-failure #result-score::after{content:' samples'}
+body #result.veil-result-menu.compact-result[data-result-panel=ecard].veil-result-failure .ascent-result-actions{margin:0 -10px!important}
+@media(max-width:480px){
+ body #result.veil-result-menu.compact-result[data-result-panel=ecard] .ascent-result-actions:has(.action-site){grid-template-columns:1fr 1fr!important}
+ body #result.veil-result-menu.compact-result[data-result-panel=ecard] .ascent-result-actions:has(.action-site) .action-retry{grid-column:1/-1}
+}
+@media(max-height:500px){
+ body #result.veil-result-menu.compact-result[data-result-panel=ecard] .veil-result-time{display:block;text-align:center;margin-bottom:8px;color:#f2ddb8}
+ body #result.veil-result-menu.compact-result[data-result-panel=ecard] .veil-result-time small{display:block;font:12px system-ui;color:#c9c0af}
+ body #result.veil-result-menu.compact-result[data-result-panel=ecard] .veil-result-time strong{display:block;font:700 clamp(24px,5vw,34px) system-ui;font-variant-numeric:tabular-nums;margin-top:4px}
+ body #result.veil-result-menu.compact-result[data-result-panel=ecard].venus-route-result{width:min(620px,calc(100vw - 24px))!important;height:calc(100dvh - 24px)!important}
+ body #result.veil-result-menu.compact-result[data-result-panel=ecard].venus-route-result .v3-result{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(150px,.65fr)!important;height:100%!important;align-items:stretch}
+ body #result.veil-result-menu.compact-result[data-result-panel=ecard].venus-route-result .ascent-result-actions{display:flex!important;flex-direction:column!important;justify-content:center;position:static}
+ body #result.veil-result-menu.compact-result[data-result-panel=ecard].veil-result-failure .v3-result{padding-top:16px!important}
+ body #lightning-result.veil-result-menu .strike-layout{display:grid;grid-template-columns:1fr 1fr;min-height:100dvh}
+ body #lightning-result.veil-result-menu .strike-scene{height:100dvh;min-height:0;width:100%;aspect-ratio:auto}
+ body #lightning-result.veil-result-menu .strike-scene svg{width:100%;height:100%;inset:0;transform:none}
+ body #lightning-result.veil-result-menu .strike-scene img{width:60%;height:60%;left:20%;top:25%;transform:rotate(15deg)}
+ body #lightning-result.veil-result-menu .strike-copy{padding:16px 20px 16px 8px}
+ body #lightning-result.veil-result-menu h1{font-size:clamp(30px,6vw,44px);margin-bottom:18px}
+ body #lightning-result.veil-result-menu .strike-links{gap:20px;justify-content:flex-start;flex-wrap:wrap}
+}
