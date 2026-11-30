@@ -1,0 +1,1 @@
+if(new URLSearchParams(location.search).get('moon')==='io'){const link=document.createElement('link');link.rel='stylesheet';link.href='../assets/jupiterMoons-DdsFlTSC.css';await new Promise((resolve,reject)=>{link.onload=resolve;link.onerror=reject;document.head.append(link)});await import('./jupiterMoons-CXcwx4fQ.js')}else await import('./io-records-20261130-f3a68de4dcfc.js');

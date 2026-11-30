@@ -1,0 +1,1 @@
+import"./browserInput-BBHdG_eQ.js";import{n as e}from"./io-records-20261130-376b6c4e2ea2.js";e(`catatumbo-v1`);
