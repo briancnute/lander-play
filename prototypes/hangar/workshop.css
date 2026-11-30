@@ -124,3 +124,7 @@ body .topbar .history-icon{min-width:44px;width:44px;padding:12px}
  .fleet-select svg{height:48px}
  .fleet-select h3{font-size:14px;margin:2px 0 6px}
 }
+
+body .console [data-custom-paint]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+body .console [data-custom-paint] .choice-glyph{font-size:22px;line-height:1}
+body .console [data-custom-paint] .choice-label{position:static;width:auto;height:auto;overflow:visible;clip-path:none;font-size:10px}
