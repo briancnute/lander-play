@@ -1,0 +1,18 @@
+
+/* Automatic Terminator results keep retry prominent and actions outside card scrolling. */
+.mercury-dusk dialog.md-arcade-result[open]{overflow:hidden}
+.mercury-dusk dialog.md-arcade-result>.md-card{margin:4px 0;overscroll-behavior:contain}
+.mercury-dusk dialog.md-arcade-result>.md-outcome{flex:none;margin:0;font-weight:650}
+.mercury-dusk dialog.md-arcade-result>.md-result-actions{grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr))!important;gap:8px!important;padding-top:8px;border-top:1px solid #98846566}
+.mercury-dusk dialog.md-arcade-result>.md-result-actions button{min-width:0;min-height:48px!important;padding:10px 12px!important;font-size:13px!important;overflow-wrap:normal}
+.mercury-dusk dialog.md-arcade-result>.md-result-actions .action-retry{--action-bg:#e9c98b;--action-border:#ffe3a9;--action-ink:#33250f;font-size:15px!important;font-weight:750!important}
+.mercury-dusk dialog.md-arcade-result>.md-result-actions .action-site,.mercury-dusk dialog.md-arcade-result>.md-result-actions .action-exit{--action-bg:#19262d;--action-border:#718087;--action-ink:#e7eeee}
+.mercury-dusk dialog.md-arcade-result .ecard button{min-height:44px!important}
+@media(max-width:480px){
+ .mercury-dusk dialog.md-arcade-result>.md-result-actions{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .mercury-dusk dialog.md-arcade-result>.md-result-actions .action-retry{grid-column:1/-1}
+}
+@media(max-height:480px){
+ .mercury-dusk dialog.md-arcade-result[open]{padding:12px;gap:6px}
+ .mercury-dusk dialog.md-arcade-result>.md-result-actions{padding-top:6px}
+}
