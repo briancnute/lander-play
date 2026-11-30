@@ -1,0 +1,162 @@
+.records-book.records-book {
+  box-sizing: border-box;
+  width: min(920px, calc(100vw - 24px));
+  min-width: 0;
+  max-width: calc(100vw - 24px);
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 16px;
+  overflow: auto;
+  color: #e8eef0;
+  background: #101e29;
+  border: 1px solid #526573;
+  border-radius: 12px;
+  font: 14px/1.45 system-ui, sans-serif;
+  overscroll-behavior: contain;
+}
+.records-book::backdrop { background: #020911c9; }
+.records-book .rb-header {
+  position: sticky;
+  top: -16px;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  pointer-events: auto;
+  text-shadow: none;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: -8px 0 8px;
+  padding: 8px 0;
+  background: #101e29;
+}
+.records-book .rb-header h1,
+.records-book .rb-header h2 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.25;
+}
+.records-book .rb-header > button { flex: 0 0 auto; }
+.records-book button:not(.records-table button),
+.records-book select {
+  box-sizing: border-box;
+  width: auto;
+  max-width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 9px 12px;
+  border: 1px solid #526573;
+  border-radius: 7px;
+  color: #e8eef0;
+  background-color: #1b303d;
+  font: inherit;
+  cursor: pointer;
+}
+.records-book select { height: 44px; padding-right: 26px; }
+.records-book .re-filters select { width: 100%; }
+.records-book .rb-context {
+  margin: 6px 0 12px;
+  color: #b8ccd3;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.records-book .rb-best {
+  min-width: 0;
+  margin: 12px 0;
+  padding: 14px 16px;
+  border: 1px solid #49625f;
+  border-radius: 10px;
+  background: linear-gradient(115deg, #203631, #172b35);
+}
+.records-book .rb-best-label {
+  margin: 0;
+  color: #bdd0c9;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+.records-book .rb-best-value {
+  margin: 4px 0;
+  color: #ffe2a2;
+  font-size: clamp(21px, 4vw, 30px);
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.records-book .rb-best-meta,
+.records-book .rb-counts {
+  margin: 5px 0 0;
+  color: #b8ccd3;
+  font-size: 12px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.records-book .rb-counts { margin: 8px 0; }
+.records-book .rb-empty {
+  margin: 12px 0;
+  padding: 12px 14px;
+  border: 1px dashed #425b67;
+  border-radius: 8px;
+  color: #b8ccd3;
+  font-size: 14px;
+}
+.records-book .rb-history {
+  min-width: 0;
+  max-width: none;
+  margin: 16px 0 0;
+  padding-top: 4px;
+  border-top: 1px solid #3c5360;
+  white-space: normal;
+}
+.records-book .rb-history > summary {
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 10px 2px;
+  color: #c6d7de;
+  font-weight: 600;
+  cursor: pointer;
+}
+.records-book .rb-history-options,
+.records-book .rb-period {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0;
+}
+.records-book .rb-history button { margin: 4px 4px 4px 0; }
+.records-book .rb-history-options button { margin: 0; }
+.records-book .re-games button[aria-pressed='true'],
+.records-book .rb-history button[aria-current='page'],
+.records-book .rb-period button[aria-pressed='true'] {
+  color: #e7fff1;
+  background: #2c4941;
+  border-color: #8bbba5;
+}
+.records-book .rb-history-note {
+  margin: 8px 0;
+  color: #a8bec9;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.records-book .rb-history:not([open]) > :not(summary) { display: none; }
+.records-book .records-table-scroll { width: 100%; max-width: 100%; }
+.records-book :focus-visible { outline: 2px solid #ffe0a0; outline-offset: 2px; }
+.records-book .records-table-scroll:focus-visible,
+.records-book .records-table button:focus-visible { outline-offset: -3px; }
+.records-book [hidden] { display: none !important; }
+@media (max-width: 500px) {
+  .records-book.records-book { padding: 12px; }
+  .records-book .rb-header { top: -12px; }
+  .records-book .rb-header h1,
+  .records-book .rb-header h2 { font-size: 18px; }
+  .records-book .rb-best { padding: 12px; }
+}
+@media (max-height: 420px) {
+  .records-book.records-book { max-height: calc(100dvh - 12px); }
+  .records-book .rb-best { padding-block: 10px; }
+  .records-book .rb-best-value { font-size: 24px; }
+}
