@@ -1,0 +1,6 @@
+#pause .exploration-graphics{margin:8px 0;padding:10px 0 2px;border-top:1px solid #87918c40}
+#pause .exploration-graphics label{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;margin:0;font-size:.82rem}
+#pause .exploration-graphics select{min-width:0;min-height:44px;height:44px;width:100%;padding:8px 10px;border:1px solid #87918c70;border-radius:7px;background:#263139;color:inherit;font:inherit}
+#pause .exploration-graphics select:focus-visible{outline:3px solid #e9c987;outline-offset:2px}
+#pause .exploration-graphics .exploration-graphics-note,#pause .exploration-graphics .exploration-graphics-status{margin:5px 0 0;font-size:.7rem;line-height:1.4;color:#c2cbc7}
+#pause .exploration-graphics .exploration-graphics-status{color:#e9c987}
