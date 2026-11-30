@@ -1,0 +1,25 @@
+
+/* Compact game selection uses the same actions, without gallery media. */
+.p2-game-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.p2.p2 .p2-tile{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:7px;min-width:0;min-height:112px;padding:16px;text-align:left;white-space:normal;overflow-wrap:anywhere;background:#142b32;border-color:#46665f;border-radius:9px;box-shadow:inset 0 3px #97bfae}
+.p2-tile strong{font-size:16px;line-height:1.25;font-weight:650}
+.p2-tile span{font-size:12px;line-height:1.35;color:#b4c9ce}
+.p2-tile small{font-size:11px;color:#b4c9ce}
+.p2-tile .p2-tile-world{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#c4d8cd}
+.p2.p2 .p2-tile-special{background:#20283a;border-color:#505a74;box-shadow:inset 0 3px #9eacd1}
+.p2.p2 .p2-tile-locked{background:#16222d;border-color:#3d4b57;box-shadow:none}
+.p2.p2 .p2-tile-locked strong{color:#b9c7cc}
+.p2.p2 .p2-tile:disabled{opacity:.55;cursor:default}
+.p2-controls{flex-wrap:wrap;gap:8px}
+.p2.p2 .p2-controls .p2-switch button{min-height:44px;padding:8px 12px;font-size:12px}
+.p2.p2 .p2-planets{justify-content:flex-start;gap:4px;margin-left:max(104px,calc(env(safe-area-inset-left) + 100px));padding-inline:8px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+.p2.p2 .p2-planets button{flex:0 0 auto;width:auto;min-width:70px;min-height:44px}
+.p2-planets canvas{pointer-events:none}
+@media(max-width:600px){
+ .p2-game-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .p2.p2 .p2-tile{padding:13px;min-height:112px}
+ .p2-tile strong{font-size:14px}
+ .p2-tile span{font-size:11px}
+ .p2-controls .p2-switch{max-width:100%}
+}
+@media(max-width:360px){.p2.p2 .p2-tile{padding:12px}.p2.p2 .p2-controls .p2-switch button{padding-inline:10px}}
