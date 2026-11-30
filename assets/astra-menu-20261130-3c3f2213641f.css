@@ -1,0 +1,47 @@
+/* Navigation floats over the view; there is no reserved page header. */
+:root{--play-header:0px}
+.play-navigation{box-sizing:border-box;position:fixed;inset:max(8px,env(safe-area-inset-top)) auto auto max(12px,env(safe-area-inset-left));height:44px;z-index:1200;color:#e5e9e9;font:14px 'Public Sans',Arial,sans-serif;touch-action:manipulation}
+.play-navigation[hidden],.play-navigation [hidden]{display:none!important}
+.play-navigation button{box-sizing:border-box;font:inherit;cursor:pointer;background:none;border:0;color:inherit;min-height:44px;line-height:1.3}
+.play-navigation button:disabled{opacity:.45;cursor:default}
+.play-navigation button:focus-visible{outline:2px solid #c8e6a9;outline-offset:-3px}
+.astra-brand{position:relative}
+.astra-brand>[data-brand]{min-width:84px;padding:0 10px;border:1px solid #345560;border-radius:9px;background:#0d2029e8;font-size:12px;font-weight:700;letter-spacing:1px;color:#e9dfc5}
+.astra-brand>[data-brand][aria-expanded=true]{background:#203744;border-color:#78918e}
+.astra-brand small{display:inline-block;font-size:10px;transition:transform .12s ease}
+.astra-brand>[aria-expanded=true] small{transform:rotate(180deg)}
+.astra-secondary{box-sizing:border-box;position:absolute;top:calc(100% + 6px);left:0;width:min(340px,calc(100vw - 24px - env(safe-area-inset-left) - env(safe-area-inset-right)));max-height:calc(100dvh - 72px - env(safe-area-inset-top) - env(safe-area-inset-bottom));padding:10px;background:#11232e;border:1px solid #405760;border-radius:12px;box-shadow:0 14px 40px #0008;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scroll-padding:8px}
+.astra-secondary button{display:block;width:100%;padding:10px;text-align:left;font-size:13px;border-radius:7px;white-space:normal;overflow-wrap:anywhere}
+.astra-secondary button[aria-current]{color:#e4f5ee;background:#28443f;box-shadow:inset 3px 0 #9cd7bf}
+.astra-secondary h2{margin:0 10px 5px;color:#90aab5;font-size:10px;font-weight:700;line-height:1.4;letter-spacing:1.25px;text-transform:uppercase}
+.astra-menu-section+.astra-menu-section{border-top:1px solid #78928a30;margin-top:7px;padding-top:7px}
+.astra-menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px 5px}
+.astra-menu-grid>[data-accomplishments]{grid-column:1/-1}
+.astra-secondary [data-extras]{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #78928a30;border-radius:0 0 7px 7px;margin-top:7px;color:#a8c0c8}
+.astra-secondary [data-extras] span{font-size:22px;line-height:1}
+.astra-archive-head{position:sticky;top:0;z-index:1;background:#11232e;display:flex;align-items:center;gap:10px;padding-bottom:6px;margin-bottom:8px;border-bottom:1px solid #78928a30}
+.astra-archive-head>[data-extras-back]{flex:0 0 auto;width:auto;color:#c6dfd7}
+.astra-archive-head h2{margin:0;font-size:12px;letter-spacing:.3px;text-transform:none}
+.astra-tools{display:flex;gap:8px;padding-inline:10px}
+.astra-tools:empty{display:none}
+.astra-tools .device-preview-controls{flex-wrap:wrap;border:0;padding:0 0 8px;gap:4px}
+.astra-preview-label{flex-basis:100%;margin:6px 0 2px;font-size:12px;color:#a8c0c8}
+.astra-tools .device-preview-controls button{width:44px;min-height:44px;padding:0}
+.astra-secondary [data-clear-scores]{color:#c9abaa}
+@media(hover:hover){.astra-secondary button:hover:not(:disabled){background:#ffffff0d}.astra-secondary button[aria-current]:hover{background:#34554e}}
+@media(prefers-reduced-motion:reduce){.astra-brand small{transition:none}}
+@media(max-width:360px){.astra-secondary{padding:8px}.astra-secondary button{padding-inline:8px;font-size:12px}}
+
+body:has(.play-navigation:not([hidden])) .pm-page>nav{display:none}
+body:has(.play-navigation:not([hidden])) .pm-grid{padding-top:60px;box-sizing:border-box}
+body:has(.play-navigation:not([hidden])) .ency-guide{top:0}
+body:has(.play-navigation:not([hidden])) .ency-guide .fg-head{padding-left:max(112px,calc(env(safe-area-inset-left) + 100px))}
+body:has(.play-navigation:not([hidden])) .fg-toolbar>button{display:none}
+body:has(.play-navigation:not([hidden])) .fg-dialog{height:min(880px,calc(100dvh - 60px))}
+body:has(.play-navigation:not([hidden])) .pm-overlay{top:0}
+body:has(.play-navigation:not([hidden])) .pm-sheet{height:min(850px,calc(100dvh - 48px))}
+@media(max-width:600px){body:has(.play-navigation:not([hidden])) .pm-sheet{height:100dvh;padding-top:0}}
+@media(max-width:520px){body:has(.play-navigation:not([hidden])) .fg-dialog{height:100dvh}.ency-guide .fg-head{padding-top:9px}}
+body:has(.astra-visual[data-workshop-open="true"])>.play-navigation{visibility:hidden;pointer-events:none}
+/* The preview owns inertness and returns to its exact tool on exit. */
+.play-navigation:has(.astra-brand[inert]) .astra-secondary{visibility:hidden}
