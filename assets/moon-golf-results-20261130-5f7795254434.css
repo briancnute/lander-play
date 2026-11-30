@@ -1,0 +1,35 @@
+body #result.golf-shot-result{display:flex;flex-direction:column;gap:0;width:min(360px,calc(100vw - 24px));max-height:calc(100dvh - 24px);bottom:max(12px,env(safe-area-inset-bottom));right:max(12px,env(safe-area-inset-right));padding:0;overflow:hidden;border:1px solid #d4c39b55;border-radius:14px;background:#151e24f5;box-shadow:0 14px 48px #0006}
+body #result.golf-shot-result .golf-result-content{min-height:0;overflow:auto;overscroll-behavior:contain;padding:18px 18px 0}
+body #result.golf-shot-result #result-value{font-size:clamp(24px,5vw,32px);line-height:1.15;margin:8px 0 4px;letter-spacing:-.04em}
+body #result.golf-shot-result #result-detail:empty{display:none}
+body #result.golf-shot-result .golf-result-options{margin:4px 0 0;border:0;padding:0}
+body #result.golf-shot-result summary{display:list-item;min-height:44px;align-content:center;cursor:pointer;color:#b8c2c4;font-size:12px;padding:10px 0;touch-action:manipulation}
+body #result.golf-shot-result #again{width:100%;margin:0 0 12px;min-height:44px;background:transparent;color:#eeeee7;border:1px solid #9ea9ab66;font-size:13px;font-weight:500}
+body #result.golf-shot-result .golf-result-footer{display:flex;flex:none;gap:8px;padding:12px 18px 16px;border-top:1px solid #ffffff14}
+body #result.golf-shot-result .golf-result-footer button{min-width:0;min-height:44px;margin:0;flex:1;width:auto;font-size:13px;border-radius:9px}
+body #result.golf-shot-result .golf-result-footer .golf-result-primary{flex:2;background:#e2c493;color:#172027;border:1px solid #e2c493;font-weight:600}
+body #result.golf-shot-result .golf-result-footer #again.golf-result-primary{margin:0;background:#e2c493;color:#172027;border-color:#e2c493;font-weight:600}
+body #result.golf-shot-result #next{color:#e6ebea;background:transparent;border:1px solid #9ea9ab66;font-size:13px}
+body #result.golf-shot-result summary:focus-visible{outline:2px solid #e2c493;outline-offset:2px;border-radius:4px}
+body #golf-scorecard.golf-result-card{display:flex!important;flex-direction:column;width:min(430px,calc(100vw - 24px))!important;max-height:calc(100dvh - 24px)!important;padding:0!important;overflow:hidden!important;border-radius:14px!important}
+body #golf-scorecard.golf-result-card .golf-score-content{min-height:0;overflow:auto;overscroll-behavior:contain;padding:16px 18px 0}
+body #golf-scorecard.golf-result-card header{margin-bottom:0!important}
+body #golf-scorecard.golf-result-card .golf-score-status{margin:9px 0 10px;color:#e2c493;font-size:11px;letter-spacing:.09em;text-transform:uppercase}
+body #golf-scorecard.golf-result-card table{margin-bottom:4px}
+body #golf-scorecard.golf-result-card .golf-score-recent{background:#e2c4930e!important;color:#f5dfb7!important}
+body #golf-scorecard.golf-result-card .golf-result-options{margin:0;border:0;padding:0}
+body #golf-scorecard.golf-result-card summary{display:list-item;min-height:44px;align-content:center;cursor:pointer;color:#b8c2c4;font-size:12px;padding:10px 0;touch-action:manipulation}
+body #golf-scorecard.golf-result-card .golf-score-restart{width:100%;min-height:44px!important;margin:0 0 12px!important;background:transparent!important;color:#eeeee7!important}
+body #golf-scorecard.golf-result-card .golf-score-footer{display:flex;flex:none;gap:8px;padding:12px 18px 16px;border-top:1px solid #ffffff14}
+body #golf-scorecard.golf-result-card .golf-score-footer button{flex:1!important;min-width:0;min-height:44px!important;border-radius:9px!important}
+body #golf-scorecard.golf-result-card #course-next{flex:2!important;background:#e2c493!important;border-color:#e2c493!important;color:#172027!important;font-weight:600!important}
+body #golf-scorecard.golf-result-card summary:focus-visible{outline:2px solid #e2c493;outline-offset:2px;border-radius:4px}
+@media(max-height:420px){
+ body #result.golf-shot-result .golf-result-content{padding-top:12px}
+ body #result.golf-shot-result .golf-result-footer{padding-block:8px}
+ body #golf-scorecard.golf-result-card .golf-score-content{padding-top:12px}
+ body #golf-scorecard.golf-result-card .golf-score-footer{padding-block:8px}
+ body #golf-scorecard.golf-result-card .golf-score-status{margin-block:5px}
+ body #golf-scorecard.golf-result-card header [aria-hidden]{width:40px!important;height:40px!important;background-size:1480px 40px!important}
+ body #golf-scorecard.golf-result-card th,body #golf-scorecard.golf-result-card td{padding:5px 2px!important}
+}
