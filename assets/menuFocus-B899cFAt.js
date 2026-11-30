@@ -1,0 +1,1 @@
+var e=new WeakMap;function t(t,n){let r=e.get(t);r!==void 0&&cancelAnimationFrame(r);function i(){if(e.delete(t),!(!t.open||!n.isConnected||window.AstraLoading?.canceled)){if(window.AstraLoading?.blocked){e.set(t,requestAnimationFrame(i));return}n.focus({preventScroll:!0})}}i()}export{t};
