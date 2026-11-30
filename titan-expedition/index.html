@@ -11,7 +11,7 @@
 })();
 </script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#55391f"><title>ASTRA · Titan — Through the Haze</title>  
-  <script type="module" crossorigin src="../assets/titan-DN-3HrqF.js"></script>
+  <script type="module" crossorigin src="../assets/astra-craft-20261130-c2dda9e2cc82-14.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/browserInput-0w3_BDLf.js">
   <link rel="modulepreload" crossorigin href="../assets/menuFocus-B899cFAt.js">
   <link rel="modulepreload" crossorigin href="../assets/arcadeMenu-4qBatQlA.js">
@@ -27,7 +27,7 @@
   <link rel="modulepreload" crossorigin href="../assets/emojiCraft-D4fiu31S.js">
   <link rel="modulepreload" crossorigin href="../assets/rolldown-runtime-BJX4KsWX.js">
   <link rel="modulepreload" crossorigin href="../assets/activityHomes-drwk49qf.js">
-  <link rel="modulepreload" crossorigin href="../assets/flightEquipment-DU8hBwO5.js">
+  <link rel="modulepreload" crossorigin href="../assets/astra-craft-20261130-c2dda9e2cc82-03.js">
   <link rel="modulepreload" crossorigin href="../assets/audio-C6AvYuZ2.js">
   <link rel="modulepreload" crossorigin href="../assets/titanRecords-DDoXZ_6B.js">
   <link rel="modulepreload" crossorigin href="../assets/ancientGuidance-hVH2q4Qr.js">
@@ -36,18 +36,19 @@
   <link rel="stylesheet" crossorigin href="../assets/flightEquipment-ZLFrsO0E.css">
   <link rel="stylesheet" crossorigin href="../assets/specialRunRecords-6iPDj5kO.css">
   <link rel="stylesheet" crossorigin href="../assets/titan-CawGhq_R.css">
-</head><body data-activity="titan-lander">
+<link rel="stylesheet" href="../assets/astra-craft-20261130-6ba81ac2f0d7.css" data-astra-craft-clarity="20261130"><link rel="stylesheet" href="../assets/titan-arrival-20261130-b419b090c0f1.css" data-astra-titan-arrival="20261130"></head><body data-activity="titan-lander">
 <section id="flight" aria-label="Titan lander flight"><canvas id="world" tabindex="0" aria-label="Titan: rotate with arrows or A/D, thrust with Space, precision thrust with Shift. Collect seven samples and land."></canvas>
 <header><nav><button id="pause">Pause</button></nav></header>
-<div id="hud"><span id="objective">0 / 7 · COLLECT SAMPLES</span><span id="health">Fuel 100%</span><span id="clock">0.0 s</span></div><p id="notice" role="status"></p><div id="target-cue" hidden></div><p id="velocity"></p>
+<div id="hud"><span id="titan-location">TITAN<small>Polar inlets</small></span><span id="objective">0 / 7 · COLLECT SAMPLES</span><span id="health">Fuel 100%</span><span id="clock">0.0 s</span></div><p id="notice" role="status"></p><div id="target-cue" hidden></div><p id="velocity"></p>
 <div id="controls"><button data-control="left" id="left">↶</button><button data-control="right" id="right">↷</button><span></span><button data-control="special" id="special">PRECISION</button><button data-control="main" id="main">↑<small>THRUST</small></button></div>
 <dialog id="panel" aria-labelledby="panel-title">
-<p class="eyebrow" id="panel-kicker">TITAN</p><h2 id="panel-title">Through the Haze</h2><p id="panel-copy"></p>
+<p class="eyebrow" id="panel-kicker">TITAN · POLAR INLETS</p><h2 id="panel-title">Through the Haze</h2><p id="panel-copy"></p>
+<p id="landing-history">Huygens landed on Titan in 2005.</p>
 <details id="flight-controls"><summary>Controls</summary><dl id="control-list"></dl><p>Tilt, then thrust. Release to coast; turn the other way and thrust to brake. Precision gives a gentler burn.</p><p>Land upright below 2.5 m/s down and 2 m/s across. Keep clear of the liquid and rough terrain.</p></details>
-<details id="about"><summary>About Titan</summary><p>Titan gravity is 1.352 m/s². Near-surface air uses 1.467 bar and 94 K, with nitrogen-dominated density and speed-dependent drag. These are representative Titan conditions, not a live weather forecast. The lander mass, engine, route and samples are designed for play. This polar inlet landscape is inspired by Titan’s lakes and icy shores, not a mapped landing site. Dated lighting controls the diffuse haze; Saturn and stars are hidden.</p><a href="https://science.nasa.gov/saturn/moons/titan/facts/" target="_blank" rel="noopener">NASA · Titan facts</a><p id="context"></p></details>
+<details id="about"><summary>About Titan</summary><p>ESA’s Huygens probe landed on Titan on 14 January 2005. This game’s polar-inlet route is fictional and does not recreate the Huygens landing site.</p><a href="https://science.nasa.gov/mission/cassini/spacecraft/huygens-probe/" target="_blank" rel="noopener">NASA · The Huygens landing ↗</a><p>Titan gravity is 1.352 m/s². Near-surface air uses 1.467 bar and 94 K, with nitrogen-dominated density and speed-dependent drag. These are representative Titan conditions, not a live weather forecast. The lander mass, engine, route and samples are designed for play. This polar inlet landscape is inspired by Titan’s lakes and icy shores, not a mapped landing site. Dated lighting controls the diffuse haze; Saturn and stars are hidden.</p><a href="https://science.nasa.gov/saturn/moons/titan/facts/" target="_blank" rel="noopener">NASA · Titan facts</a><p id="context"></p></details>
 <p id="result-saved" role="status" hidden></p>
 <div id="craft-choice"></div>
 <div class="menu-tools"><button id="records">Records</button><span id="best"></span><button id="sound" aria-pressed="true">Sound on</button></div>
-<div class="actions"><button id="continue" class="primary">Launch</button><button id="resume-saved" hidden>Resume saved flight</button><button id="retry" hidden>Restart</button><button id="leave">Back to moons</button></div>
+<div class="actions"><button id="continue" class="primary">Lift off</button><button id="resume-saved" hidden>Resume saved flight</button><button id="retry" hidden>Restart</button><button id="leave">Back to moons</button></div>
 </dialog>
 </section></body></html>

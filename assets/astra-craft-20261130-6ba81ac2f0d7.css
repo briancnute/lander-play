@@ -1,0 +1,13 @@
+
+/* Craft ownership stays distinct from per-level handling. */
+.flight-equipment-summary .equipment-ownership{display:block;font:600 9px/1.4 system-ui;color:#d8bc83;letter-spacing:.03em}
+.flight-craft-editor .equipment-name{margin:4px 0;font-weight:600;overflow-wrap:anywhere}
+.flight-craft-editor .equipment-scope{margin:4px 0 12px;text-align:center;font:11px/1.45 system-ui;color:#b7cbd1}
+.flight-craft-editor .equipment-use{margin:8px 0;color:#b7cbd1;font:11px/1.5 system-ui}
+.flight-craft-editor .equipment-use summary{cursor:pointer;min-height:44px;display:list-item;align-content:center;padding:10px 0;color:#dfc695}
+.flight-craft-editor .equipment-use p{font:11px/1.5 system-ui;margin:6px 0}
+.flight-craft-editor .equipment-tuning-title{font:600 11px/1.5 system-ui;margin:8px 0;color:#c6d9df}
+.flight-craft-editor .craft-editor-heading{position:sticky;top:-12px;z-index:2;background:#12232e;padding:8px 0}
+.flight-craft-editor .craft-editor-heading strong{white-space:normal}
+.flight-craft-editor .craft-editor-heading button{min-height:44px}
+.flight-craft-editor .custom-craft-choice [data-change]{min-height:44px!important;height:auto}

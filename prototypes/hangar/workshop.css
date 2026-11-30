@@ -69,3 +69,58 @@ body .console .choice-color{width:34px;height:34px}
 body .console #adjust-button{font-size:22px;padding:3px 8px;min-width:34px;line-height:1}
 body .console .shelf-heading{margin:0;padding-block:5px}
 @media(max-width:760px){body .console .choices{grid-template-columns:repeat(auto-fill,minmax(48px,1fr));grid-auto-rows:52px}body .console .choice{height:52px}body .console .choice svg{height:40px}}
+
+/* A saved design, the workbench selection, and the flight snapshot are distinct. */
+body.fleet-view dialog[open]{display:flex;flex-direction:column;overflow:hidden;gap:0}
+body.fleet-view .dialog-head{flex:0 0 auto;align-items:center;gap:8px}
+body.fleet-view .dialog-head h2{font-size:24px;margin:0}
+body.fleet-view .fleet-subtitle{font-size:12px;margin:4px 0 8px}
+#fleet-close{flex:0 0 auto;min-width:44px;min-height:44px;padding:8px}
+.fleet-body{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:0 3px 4px}
+.fleet-body .fleet-grid{max-height:none;overflow:visible;margin-top:4px;padding:2px}
+.fleet-flight-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.fleet-flight-summary>div{min-width:0}
+.fleet-flight-summary span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.fleet-flight-summary strong{display:block;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+#fleet-default{flex:0 0 auto;font-size:11px;min-height:44px;padding:8px}
+.fleet-help{font-size:12px;color:var(--muted)}
+.fleet-help summary{min-height:44px;padding:13px 0;cursor:pointer;color:var(--paper)}
+.fleet-help p{font-size:12px;margin:0 0 12px}
+.fleet-card .fleet-workbench-state,.fleet-card .fleet-flight-state,.fleet-card .fleet-eligibility{font-size:11px;line-height:1.4;margin:3px 0 8px;overflow-wrap:anywhere}
+.fleet-card.selected .fleet-workbench-state{color:var(--gold)}
+.fleet-card .fleet-flight-state{color:#b7d9c3}
+.fleet-eligibility,#craft-eligibility{color:var(--gold);font-size:11px}
+.fleet-card .card-actions{margin-top:8px}
+.fleet-footer{display:flex;flex-wrap:wrap;flex:0 0 auto;gap:8px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.fleet-footer button{min-height:44px;font-size:12px;padding:9px 12px}
+.fleet-footer #new-craft{margin-right:auto}
+.fleet-footer #fleet-ok{min-height:44px;background:#1b2a32;border:1px solid var(--line);color:var(--paper);border-radius:8px;font-weight:400}
+.fleet-footer #fleet-ok.primary{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
+#fleet-status{flex:0 0 auto;font-size:12px;line-height:1.4;margin:10px 0 0;overflow-wrap:anywhere;color:var(--gold)}
+#fleet-status:empty{display:none}
+#fleet-status.is-error{color:#f0b9ae}
+body .topbar button,body .topbar .history-icon{min-height:44px}
+body .topbar .history-icon{min-width:44px;width:44px;padding:12px}
+@media(max-width:480px){
+ body .topbar{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+ body .editor-actions{grid-column:1;grid-row:1;min-width:0;overflow-x:auto;padding:2px}
+ body .topbar #save-close-button{grid-column:1;grid-row:2;justify-self:end;font-size:11px;padding-inline:12px}
+ .fleet-footer #new-craft{flex:1 1 100%}
+ .fleet-footer #fleet-use{flex:1 1 auto}
+}
+@media(max-height:400px){
+ body.fleet-view dialog{padding:10px}
+ body.fleet-view .dialog-head h2{font-size:21px}
+ body.fleet-view .fleet-subtitle{margin-bottom:4px;font-size:11px}
+ .fleet-footer{margin-top:6px;padding-top:6px}
+ .fleet-select svg{height:90px}
+}
+@media(max-height:400px) and (min-width:481px){
+ body.fleet-view .fleet-subtitle{display:none}
+ .fleet-body{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-content:start}
+ .fleet-flight-summary{min-width:0;padding:4px 0;border-bottom:0}
+ .fleet-help{align-self:start}
+ .fleet-help[open],.fleet-help:first-child,.fleet-body .fleet-grid{grid-column:1/-1}
+ .fleet-select svg{height:48px}
+ .fleet-select h3{font-size:14px;margin:2px 0 6px}
+}
