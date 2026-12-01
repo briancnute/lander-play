@@ -1,0 +1,1 @@
+import"./browserInput-BBHdG_eQ.js";import{n as e}from"./moon-golf-startup-20261130-5948c3c02e3c-01.js";e();
