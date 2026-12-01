@@ -1,0 +1,1 @@
+import{p as e}from"./scenic-rest-20261130-5574ce27a603-04.js";function t(){return e(`surface:earth-golf`,`Earth · Pitch n Putt`,[],`Earth Golf`)}export{t as openEarthGolfRecords};
