@@ -58,7 +58,7 @@
       -110556.01914596034
     ],
     "projectionWkt": "PROJCS[\"Equirectangular_Moon\",GEOGCS[\"GCS_Moon\",DATUM[\"D_Moon\",SPHEROID[\"Moon_localRadius\",1737400.0,0.0]],PRIMEM[\"Reference_Meridian\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Equidistant_Cylindrical\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",180.0],PARAMETER[\"Standard_Parallel_1\",-3.0],UNIT[\"Meter\",1.0]]",
-    "note": "Origin is the LM descent-stage point in this mission\u2019s published mapping archive. Coordinates are source projected metres minus that origin (east/north), rounded to 1 cm for storage, not claims of centimetre accuracy. This frame has not replaced existing game coordinates."
+    "note": "Origin is the LM descent-stage point in this mission’s published mapping archive. Coordinates are source projected metres minus that origin (east/north), rounded to 1 cm for storage, not claims of centimetre accuracy. This frame has not replaced existing game coordinates."
   },
   "sourceProjection": {
     "origin": "LM",
@@ -73,11 +73,38 @@
       -110556.01914596034
     ],
     "projectionWkt": "PROJCS[\"Equirectangular_Moon\",GEOGCS[\"GCS_Moon\",DATUM[\"D_Moon\",SPHEROID[\"Moon_localRadius\",1737400.0,0.0]],PRIMEM[\"Reference_Meridian\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Equidistant_Cylindrical\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",180.0],PARAMETER[\"Standard_Parallel_1\",-3.0],UNIT[\"Meter\",1.0]]",
-    "note": "Origin is the LM descent-stage point in this mission\u2019s published mapping archive. Coordinates are source projected metres minus that origin (east/north), rounded to 1 cm for storage, not claims of centimetre accuracy. This frame has not replaced existing game coordinates."
+    "note": "Origin is the LM descent-stage point in this mission’s published mapping archive. Coordinates are source projected metres minus that origin (east/north), rounded to 1 cm for storage, not claims of centimetre accuracy. This frame has not replaced existing game coordinates."
   },
   "sourceProduct": "NAC_DTM_APOLLO14",
   "sourcePage": "https://data.lroc.im-ldi.com/lroc/view_rdr/NAC_DTM_APOLLO14",
   "auditFile": "audit.json",
   "geometryScale": 1,
-  "accuracy": "Measured 2 m orbital stereo terrain; not centimetre accuracy or exact photo microrelief."
+  "accuracy": "Measured 2 m orbital stereo terrain; not centimetre accuracy or exact photo microrelief.",
+  "context": {
+    "bounds": {
+      "west": -8192,
+      "east": 8192,
+      "south": -8192,
+      "north": 8192
+    },
+    "width": 257,
+    "height": 257,
+    "gridStepM": 64,
+    "encoding": "float32-le",
+    "heightScaleM": 1,
+    "heightOffsetM": 0,
+    "url": "context.f32",
+    "sha256": "8336f6012450ed972dcafdc85ec52abd946d87f1bf84302e839f1a94d1499718",
+    "bytes": 264196,
+    "sourceProduct": "sldem2015_512_30s_00s_315_360_float",
+    "sourceUrl": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/sldem2015/tiles/float_img/sldem2015_512_30s_00s_315_360_float.img",
+    "sourceByteRange": [
+      158883840,
+      185149439
+    ],
+    "sourceRangeSha256": "680e6816186a1a24cc2809ea238829ad3003d0d763604095b3d2493cbe2c92b1",
+    "minHeightM": -183.86943146084263,
+    "maxHeightM": 251.19066191886782,
+    "note": "SLDEM2015 measured/interpolated regional elevations at ~59 m source resolution. Render context only; 128 m joins blend to the existing NAC grid."
+  }
 }
