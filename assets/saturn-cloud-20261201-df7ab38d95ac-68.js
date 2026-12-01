@@ -1,0 +1,1 @@
+import{n as e,wt as t}from"./saturn-cloud-20261201-df7ab38d95ac-176.js";import{o as n,r}from"./saturn-cloud-20261201-df7ab38d95ac-61.js";function i(){return t(new n(localStorage).load(),localStorage).unlocked}function a(t){let i=r(e(`venus`,new n(localStorage).load(),localStorage));return i.addEventListener(`close`,t,{once:!0}),{destroy:()=>i.close()}}export{i as n,a as t};

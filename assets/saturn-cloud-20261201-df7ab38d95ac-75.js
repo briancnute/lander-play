@@ -1,0 +1,1 @@
+import{t as e}from"./moonFlightSites-CMv6d5Vd.js";import{i as t}from"./saturn-cloud-20261201-df7ab38d95ac-21.js";var n={mercury:[`cal`,`pro`,`dusk`],venus:[`ven`,`maat`,`deck`],earth:[`gcy`,`fuji`],moon:Object.values(e).map(e=>e.id),mars:[`vm`,`vmar`,`jez`,`gale`],neptune:t(`neptune`),jupiter:t(`jupiter`),saturn:t(`saturn`)},r=(e,t)=>!!n[e]?.includes(t);export{r as n,n as t};

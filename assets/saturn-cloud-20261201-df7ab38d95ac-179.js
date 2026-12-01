@@ -1,0 +1,1 @@
+import{p as e}from"./saturn-cloud-20261201-df7ab38d95ac-03.js";function t(){return e(`surface:earth-golf`,`Earth · Pitch n Putt`,[],`Earth Golf`)}export{t as openEarthGolfRecords};
