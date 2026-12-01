@@ -1,0 +1,1 @@
+import{n as e,wt as t}from"./gas-collectors-20261201-b49911d9b16e-102.js";import{o as n,r}from"./gas-collectors-20261201-b49911d9b16e-54.js";function i(){return t(new n(localStorage).load(),localStorage).unlocked}function a(t){let i=r(e(`venus`,new n(localStorage).load(),localStorage));return i.addEventListener(`close`,t,{once:!0}),{destroy:()=>i.close()}}export{i as n,a as t};
