@@ -1,0 +1,1 @@
+import{p as e}from"./saturn-random-20261202-2529bfd79ceb-03.js";function t(){return e(`surface:earth-golf`,`Earth · Pitch n Putt`,[],`Earth Golf`)}export{t as openEarthGolfRecords};
