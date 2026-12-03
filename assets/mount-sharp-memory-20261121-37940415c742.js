@@ -1,1 +1,0 @@
-import{t as e}from"./mount-sharp-memory-20261121-8cc10f969dbf.js";function t(){return e(`surface:earth-golf`,`Earth · Pitch n Putt`,[],`Earth Golf`)}export{t as openEarthGolfRecords};

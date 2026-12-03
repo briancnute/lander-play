@@ -1,1 +1,0 @@
-import{t as e}from"./gas-collectors-20261201-b49911d9b16e-25.js";function t(){return e(`surface:earth-golf`,`Earth · Pitch n Putt`,[],`Earth Golf`)}export{t as openEarthGolfRecords};

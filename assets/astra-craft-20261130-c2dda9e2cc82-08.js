@@ -1,1 +1,0 @@
-import{p as e}from"./astra-craft-20261130-c2dda9e2cc82-13.js";function t(){return e(`surface:earth-golf`,`Earth · Pitch n Putt`,[],`Earth Golf`)}export{t as openEarthGolfRecords};

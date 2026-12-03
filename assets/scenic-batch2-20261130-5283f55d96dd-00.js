@@ -1,1 +1,0 @@
-import{p as e}from"./scenic-batch2-20261130-5283f55d96dd-04.js";function t(){return e(`surface:earth-golf`,`Earth · Pitch n Putt`,[],`Earth Golf`)}export{t as openEarthGolfRecords};

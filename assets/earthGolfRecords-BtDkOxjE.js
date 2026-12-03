@@ -1,1 +1,0 @@
-import{p as e}from"./visual-Dcuq_NP7.js";function t(){return e(`surface:earth-golf`,`Earth · Pitch n Putt`,[],`Earth Golf`)}export{t as openEarthGolfRecords};
