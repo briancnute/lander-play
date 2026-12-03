@@ -1,0 +1,1 @@
+import"./browserInput-BBHdG_eQ.js";import{n as e}from"./borders-dust-20261203-0ba437a492d4-59.js";e(`catatumbo-v1`);

@@ -1,0 +1,1 @@
+import{t as e}from"./borders-dust-20261203-0ba437a492d4-48.js";function t(){return e(`surface:earth-golf`,`Earth · Pitch n Putt`,[],`Earth Golf`)}export{t as openEarthGolfRecords};
