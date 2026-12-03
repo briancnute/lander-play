@@ -1,0 +1,1 @@
+import{n as e,wt as t}from"./camera-mars-20261203-ab77f9233213-116.js";import{o as n,r}from"./camera-mars-20261203-ab77f9233213-58.js";function i(){return t(new n(localStorage).load(),localStorage).unlocked}function a(t){let i=r(e(`venus`,new n(localStorage).load(),localStorage));return i.addEventListener(`close`,t,{once:!0}),{destroy:()=>i.close()}}export{i as n,a as t};

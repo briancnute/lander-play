@@ -1,0 +1,1 @@
+import"./browserInput-BBHdG_eQ.js";import{n as e}from"./camera-mars-20261203-ab77f9233213-37.js";e(`catatumbo-v1`);

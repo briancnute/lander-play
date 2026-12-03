@@ -1,0 +1,1 @@
+import{p as e}from"./camera-mars-20261203-ab77f9233213-04.js";function t(){return e(`surface:earth-golf`,`Earth · Pitch n Putt`,[],`Earth Golf`)}export{t as openEarthGolfRecords};
